@@ -357,8 +357,8 @@ The dashboard is built with Streamlit and Plotly, and connects to PostgreSQL by 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Retail-Sales-ETL-Analytics.git
-cd Retail-Sales-ETL-Analytics
+git clone https://github.com/arpit-m-bangre/retail-sales-etl-analytics.git
+cd retail-sales-etl-analytics
 ```
 
 ### 2. Create a Virtual Environment
@@ -503,6 +503,3 @@ Or open individual queries in pgAdmin to run them one by one.
 ---
 
 > Built as a portfolio project to demonstrate practical Python data engineering, SQL analytics, and business intelligence skills.
-#   r e t a i l - s a l e s - e t l - a n a l y t i c s 
- 
- 
