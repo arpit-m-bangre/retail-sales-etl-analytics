@@ -354,7 +354,7 @@ def create_interview_guide_docx(output_path):
         ("SQL Queries Count", "20 Business KPI Queries (database/queries.sql)"),
         ("Dashboard Pages", "Executive Dashboard, Sales Performance, Product Analysis, Customer Insights"),
         ("Live Streamlit URL", "https://retail-sales-data-platform.streamlit.app/"),
-        ("GitHub Repository", "https://github.com/mahimayadav04/retail-sales-etl-analytics"),
+        ("GitHub Repository", "https://github.com/arpit-m-bangre/retail-sales-etl-analytics"),
     ]
 
     t = doc.add_table(rows=len(table_data), cols=2)

@@ -496,13 +496,13 @@ Or open individual queries in pgAdmin to run them one by one.
 
 ## Author
 
-**Mahima Yadav**
+**Arpit Bangre**
 
-- GitHub: [github.com/mahimayadav04](https://github.com/mahimayadav04)
-- LinkedIn: [linkedin.com/in/mahimayadav01](https://www.linkedin.com/in/mahimayadav01/)
+- GitHub: [github.com/arpit-m-bangre](https://github.com/arpit-m-bangre)
 
 ---
 
 > Built as a portfolio project to demonstrate practical Python data engineering, SQL analytics, and business intelligence skills.
-#   r e t a i l - s a l e s - e t l - a n a l y t i c s  
+#   r e t a i l - s a l e s - e t l - a n a l y t i c s 
+ 
  
